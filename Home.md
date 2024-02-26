@@ -14,9 +14,6 @@ Gistr is an [Obsidian.md](https://obsidian.md) plugin which allows the user to e
 - [OpenGist](https://github.com/thomiceli/opengist)
 
 <br />
-
----
-
 <br />
 
 # Status
