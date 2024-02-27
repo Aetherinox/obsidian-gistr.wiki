@@ -1,5 +1,5 @@
 <div align="center">
 
-See an issue? Create an [issue](https://github.com/Aetherinox/obsidian-gistr/issues)
+See an issue? Create an [report](https://github.com/Aetherinox/obsidian-gistr/issues)
 
 </div>
