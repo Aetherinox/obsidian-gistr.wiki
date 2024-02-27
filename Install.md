@@ -8,8 +8,6 @@
 
 <br />
 
----
-
 The following instructions explain how to install Gistr within your copy of [Obsidian.md](https://obsidian.md)
 
 ---
