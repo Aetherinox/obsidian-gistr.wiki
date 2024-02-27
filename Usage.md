@@ -18,8 +18,10 @@
   - [Github](#github)
   - [OpenGist](#opengist)
 - [Settings](#settings)
-    - [General Settings](#general-settings)
-    - [OpenGist Settings](#opengist-settings)
+    - [General Settings Tab](#general-settings-tab)
+    - [OpenGist Settings Tab](#opengist-settings-tab)
+    - [Github Settings Tab](#github-settings-tab)
+    - [Support Tab](#support-tab)
 
 <br />
 
@@ -178,7 +180,10 @@ Each service is broken up into categories. Click the dropdown category you wish 
 
 <br />
 
-### General Settings
+### General Settings Tab
+These are generic settings that do not belong to a specific category.
+
+<br />
 
 | Setting | Description |
 | --- | --- |
@@ -186,16 +191,47 @@ Each service is broken up into categories. Click the dropdown category you wish 
 
 <br /><br />
 
-### OpenGist Settings
+### OpenGist Settings Tab
+Opengist specific settings
+
+<br />
 
 | Setting | Description |
 | --- | --- |
 | `Codeblock Background (Light)` | This will override OpenGist's default codeblock <br/>background color when using the **Light Theme**|
 | `Codeblock Background (Dark)` | This will override OpenGist's default codeblock <br/>background color when using the **Dark Theme**|
-| `Top Padding` | The padding to add between the top of the <br />codeblock which displays note settings, and<br />the gist text itself.|
-| `Bottom Padding` | The padding to add between the text of a gist <br />and the scrollbar that appears at the bottom.|
+| `Padding: Top` | The padding to add between the top of the <br />codeblock which displays note settings, and<br />the gist text itself.|
+| `Padding: Bottom` | The padding to add between the text of a gist <br />and the scrollbar that appears at the bottom.|
 | `Color Theme` | Theme to use with OpenGist codeblocks |
 | `Custom CSS` | Override the default CSS for OpenGist snippets. |
+
+<br /><br />
+
+### Github Settings Tab
+Github Gist specific settings
+
+<br />
+
+| Setting | Description |
+| --- | --- |
+| `Custom CSS` | Override the default CSS for OpenGist snippets. |
+
+<br /><br />
+
+### Support Tab
+Useful buttons and links associated to the plugin, including quick-links to OpenGist and Github resources.
+
+<br />
+
+| Setting | Description |
+| --- | --- |
+| `Getting Started` | Displays a helpful dialog with how to use Gistr |
+| `Plugin Repo` | Brings you to the Gistr repo in your browser |
+| `OpenGist: Download` | Github Repo for downloading the files to start an OpenGist <br/>server |
+| `OpenGist: Docs` | Documentation for installing and configuring OpenGist |
+| `OpenGist: Demo` | View the OpenGist demo site |
+| `Github: Gist` | Brings you to the homepage for creating a Github Gist in your browser |
+
 
 <br />
 
