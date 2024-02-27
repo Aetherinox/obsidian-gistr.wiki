@@ -23,7 +23,25 @@ Search for `Gistr` in the plugin search box
 
 <br />
 
-<p align="center"><img style="width: 85%;text-align: center;border: 1px solid #353535;" src="https://github.com/Aetherinox/obsidian-gistr/wiki/images/install_1.png"></p>
+<p align="center"><img style="width: 35%;text-align: center;border: 1px solid #353535;" src="https://github.com/Aetherinox/obsidian-gistr/assets/118329232/df404966-e4dd-41b4-bf6d-4e7ccd5c8087"></p>
+
+<br />
+
+Select the plugin in the results, and then click the **Install** button in the middle of the screen.
+
+<br />
+
+<p align="center"><img style="width: 65%;text-align: center;border: 1px solid #353535;" src="https://github.com/Aetherinox/obsidian-gistr/assets/118329232/49d8578c-2ebe-4970-8405-8c73cbd5e15e"></p>
+
+<br />
+
+In Obsidian, locate your settings ⚙️ button, select **Community Plugins** from the left-side menu, and enable <img src="https://raw.githubusercontent.com/Aetherinox/obsidian-opengist/main/Docs/images/ui/obsidian-enable.png" data-canonical-src="https://raw.githubusercontent.com/Aetherinox/obsidian-opengist/main/Docs/images/ui/obsidian-enable.png" height=20px /> **Gistr**
+
+<br />
+
+<p align="center"><img style="width: 65%;text-align: center;border: 1px solid #353535;" src="https://github.com/Aetherinox/obsidian-gistr/assets/118329232/3dbc4d62-e1dc-46d3-a110-5d59d9544531"></p>
+
+
 
 </div>
 
