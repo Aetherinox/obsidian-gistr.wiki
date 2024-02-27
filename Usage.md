@@ -14,8 +14,10 @@
 
 # Summary <!-- omit from toc -->
 
-- [About](#about)
-- [Status](#status)
+- [Usage](#usage)
+  - [Github](#github)
+  - [OpenGist](#opengist)
+- [Settings](#settings)
 
 <br />
 
@@ -53,7 +55,7 @@ subdomain.domain.com/Username/Gist_ID
 
 <br />
 
-# Github
+## Github
 To embed [Github gists](https://gist.github.com) into your notes, utilize the following:
 
 <br />
@@ -85,7 +87,7 @@ https://gist.github.com/Username/Gist_ID
 
 <br />
 
-# OpenGist
+## OpenGist
 [OpenGist](https://github.com/thomiceli/opengist) is a self-hosted solution that works in a similar manner to Github Gists, but with the added bonus that you control the entire site. It is great for private gist hosting, and also supports other users being able to register on your site and host their own gists. It also includes its own API, and is compatible with [Github CLI (command-line)](https://cli.github.com/)
 
 <br />
