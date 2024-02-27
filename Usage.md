@@ -187,7 +187,7 @@ These are generic settings that do not belong to a specific category.
 
 | Setting | Description |
 | --- | --- |
-| `Trigger Keyword` | This is the phrase to use when initializing a new gist <br />codeblock. If you change this value, you must go <br />through your notes and also change to the new keyword. |
+| `Trigger Keyword` | This is the phrase to use when initializing a new gist codeblock. If you change this value, you must go <br />through your notes and also change to the new keyword. |
 
 <br /><br />
 
