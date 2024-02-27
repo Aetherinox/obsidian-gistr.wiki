@@ -18,6 +18,8 @@
   - [Github](#github)
   - [OpenGist](#opengist)
 - [Settings](#settings)
+    - [General Settings](#general-settings)
+    - [OpenGist Settings](#opengist-settings)
 
 <br />
 
@@ -138,6 +140,8 @@ https://gist.yourdomain.com/Username/Gist_ID
 
 OpenGist also supports switching over to a **Dark Theme**:
 
+<sup>( see [Settings](#settings) section for enabling dark theme )</sup>
+
 <br />
 
 <p align="center"><img style="width: 65%;text-align: center;border: 1px solid #353535;" src="https://github.com/Aetherinox/obsidian-gistr/assets/118329232/d18bd618-dc5d-41a2-bc21-420748dd7985"></p>
@@ -149,10 +153,51 @@ OpenGist also supports switching over to a **Dark Theme**:
 <br />
 
 # Settings
-Under development
+The settings for this plugin can be accessed like other plugins.
+
+- Open **Obsidian Settings** ⚙️ interface
+- Select **Community Plugins** in left menu
+- Locate `Gistr` plugin, and click **Settings** ⚙️ icon
 
 <br />
 
+<p align="center"><img style="width: 65%;text-align: center;border: 1px solid #353535;" src="https://github.com/Aetherinox/obsidian-gistr/assets/118329232/ef0cb156-3621-4996-ad80-bea33e8759ef"></p>
+
+<br />
+
+Each service is broken up into categories. Click the dropdown category you wish to view settings for.
+
+<br />
+
+> [!NOTE] Github Settings
+> Currently, settings for Github are limited, however, in a future version, customization settings will be added so that you can modify how your Github Gists appear in your notes.
+
+<br />
+
+---
+
+<br />
+
+### General Settings
+
+| Setting | Description |
+| --- | --- |
+| `Trigger Keyword` | This is the phrase to use when initializing a new gist <br />codeblock. If you change this value, you must go <br />through your notes and also change to the new keyword. |
+
+<br /><br />
+
+### OpenGist Settings
+
+| Setting | Description |
+| --- | --- |
+| `Codeblock Background (Light)` | This will override OpenGist's default codeblock <br/>background color when using the **Light Theme**|
+| `Codeblock Background (Dark)` | This will override OpenGist's default codeblock <br/>background color when using the **Dark Theme**|
+| `Top Padding` | The padding to add between the top of the <br />codeblock which displays note settings, and<br />the gist text itself.|
+| `Bottom Padding` | The padding to add between the text of a gist <br />and the scrollbar that appears at the bottom.|
+| `Color Theme` | Theme to use with OpenGist codeblocks |
+| `Custom CSS` | Override the default CSS for OpenGist snippets. |
+
+<br />
 
 <br /><br />
 
