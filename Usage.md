@@ -198,8 +198,8 @@ Opengist specific settings
 
 | Setting | Description |
 | --- | --- |
-| `Codeblock Background (Light)` | This will override OpenGist's default codeblock <br/>background color when using the **Light Theme**|
-| `Codeblock Background (Dark)` | This will override OpenGist's default codeblock <br/>background color when using the **Dark Theme**|
+| `Codeblock Background (Light)` | This will override OpenGist's default codeblock background color when using the **Light Theme**|
+| `Codeblock Background (Dark)` | This will override OpenGist's default codeblock background color when using the **Dark Theme**|
 | `Padding: Top` | The padding to add between the top of the <br />codeblock which displays note settings, and<br />the gist text itself.|
 | `Padding: Bottom` | The padding to add between the text of a gist <br />and the scrollbar that appears at the bottom.|
 | `Color Theme` | Theme to use with OpenGist codeblocks |
@@ -227,7 +227,7 @@ Useful buttons and links associated to the plugin, including quick-links to Open
 | --- | --- |
 | `Getting Started` | Displays a helpful dialog with how to use Gistr |
 | `Plugin Repo` | Brings you to the Gistr repo in your browser |
-| `OpenGist: Download` | Github Repo for downloading the files to start an OpenGist <br/>server |
+| `OpenGist: Download` | Github Repo for downloading the files to start an OpenGist server |
 | `OpenGist: Docs` | Documentation for installing and configuring OpenGist |
 | `OpenGist: Demo` | View the OpenGist demo site |
 | `Github: Gist` | Brings you to the homepage for creating a Github Gist in your browser |
