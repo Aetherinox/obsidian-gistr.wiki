@@ -1,5 +1,5 @@
 <div align="center">
 
-**[`^        back to top        ^`](#table-of-contents-)**
+See an issue? Create an [issue](https://github.com/Aetherinox/obsidian-gistr/issues)
 
 </div>
