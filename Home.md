@@ -49,7 +49,7 @@ The following is a list of software packages and their current versions.
 
 <div align="center">
 
-**[`^        back to top        ^`](#Summary)**
+**[`^        back to top        ^`](#summary-)**
 
 </div>
 

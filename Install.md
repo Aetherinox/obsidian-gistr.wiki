@@ -105,7 +105,7 @@ To download **Gistr** using BRAT:
 
 <div align="center">
 
-**[`^        back to top        ^`](#Summary)**
+**[`^        back to top        ^`](#summary-)**
 
 </div>
 
