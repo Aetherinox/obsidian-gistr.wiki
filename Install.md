@@ -41,10 +41,44 @@ In Obsidian, locate your settings ⚙️ button, select **Community Plugins** fr
 
 <p align="center"><img style="width: 65%;text-align: center;border: 1px solid #353535;" src="https://github.com/Aetherinox/obsidian-gistr/assets/118329232/3dbc4d62-e1dc-46d3-a110-5d59d9544531"></p>
 
-
-
-</div>
-
 ---
 
 <br />
+
+## Using BRAT
+The Beta Reviewers Auto-update Tool (**BRAT**) is an Obsidian plugin which allows you to install plugins in Obsidian by simply supplying the URL to a plugin's Github Repo.
+
+<br />
+
+- Open your **Obsidian Settings** ⚙️ interface
+- Select **Community Plugins**
+- Select **Browse** button
+- Type `BRAT` in search box
+- Select **Install**
+- After install completes, select **Enable**
+
+<br />
+
+<p align="center"><img style="width: 65%;text-align: center;border: 1px solid #353535;" src="https://github.com/Aetherinox/obsidian-gistr/assets/118329232/dcb7673a-9a11-46b4-b404-bec0f32daad7"></p>
+
+<br />
+
+To download **Gistr** using BRAT:
+- Open your **Obsidian Settings** ⚙️ interface
+- Select **Community Plugins**
+- Under **Installed Plugins**, locate **BRAT** and select the **Settings** ⚙️ button.
+- Under the BRAT settings, click **Add Beta Plugin**
+- Enter `https://github.com/Aetherinox/obsidian-gistr` into the text box
+- Click **Add Plugin**
+
+<br />
+
+<p align="center"><img style="width: 65%;text-align: center;border: 1px solid #353535;" src="https://github.com/Aetherinox/obsidian-gistr/assets/118329232/8df251d1-2cdd-41fd-ae49-435450713086"></p>
+
+<br />
+
+**Gistr** should now appear in your BRAT Plugin List
+
+<br />
+
+<p align="center"><img style="width: 65%;text-align: center;border: 1px solid #353535;" src="https://github.com/Aetherinox/obsidian-gistr/assets/118329232/2650ef3f-27ca-44c8-9a7e-d5f041ef643c"></p>
