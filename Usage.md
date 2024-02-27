@@ -200,8 +200,8 @@ Opengist specific settings
 | --- | --- |
 | `Codeblock Background (Light)` | This will override OpenGist's default codeblock background color when using the **Light Theme**|
 | `Codeblock Background (Dark)` | This will override OpenGist's default codeblock background color when using the **Dark Theme**|
-| `Padding: Top` | The padding to add between the top of the <br />codeblock which displays note settings, and<br />the gist text itself.|
-| `Padding: Bottom` | The padding to add between the text of a gist <br />and the scrollbar that appears at the bottom.|
+| `Padding: Top` | The padding to add between the top of the codeblock which displays note settings, and<br />the gist text itself.|
+| `Padding: Bottom` | The padding to add between the text of a gist and the scrollbar that appears at the bottom.|
 | `Color Theme` | Theme to use with OpenGist codeblocks |
 | `Custom CSS` | Override the default CSS for OpenGist snippets. |
 
