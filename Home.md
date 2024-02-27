@@ -8,12 +8,30 @@
 
 <br />
 
+---
+
+<br />
+
+# Summary <!-- omit from toc -->
+
+- [About](#about)
+- [Status](#status)
+
+<br />
+
+---
+
+<br />
+
 # About
 Gistr is an [Obsidian.md](https://obsidian.md) plugin which allows the user to embed gist snippets within your notes. Currently, the following services are supported:
 - [Github Gists]([gists](https://gist.github.com))
 - [OpenGist](https://github.com/thomiceli/opengist)
 
 <br />
+
+---
+
 <br />
 
 # Status
@@ -31,7 +49,7 @@ The following is a list of software packages and their current versions.
 
 <div align="center">
 
-**[`^        back to top        ^`](https://github.com/Aetherinox/obsidian-gistr/wiki)**
+**[`^        back to top        ^`](#Summary)**
 
 </div>
 

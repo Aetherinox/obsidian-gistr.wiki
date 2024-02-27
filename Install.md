@@ -8,11 +8,28 @@
 
 <br />
 
-The following instructions explain how to install Gistr within your copy of [Obsidian.md](https://obsidian.md)
+---
+
+<br />
+
+# Summary <!-- omit from toc -->
+
+- [About](#about)
+- [Status](#status)
+
+<br />
 
 ---
 
 <br />
+
+# Installation
+The following instructions explain how to install Gistr within your copy of [Obsidian.md](https://obsidian.md)
+
+<br />
+
+---
+
 <br />
 
 ## Using Obsidian
@@ -88,7 +105,7 @@ To download **Gistr** using BRAT:
 
 <div align="center">
 
-**[`^        back to top        ^`](https://github.com/Aetherinox/obsidian-gistr/wiki/Install)**
+**[`^        back to top        ^`](#Summary)**
 
 </div>
 
