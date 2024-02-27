@@ -88,7 +88,7 @@ To download **Gistr** using BRAT:
 
 <div align="center">
 
-**[`^        back to top        ^`](#install)**
+**[`^        back to top        ^`](https://github.com/Aetherinox/obsidian-gistr/wiki/Install)**
 
 </div>
 

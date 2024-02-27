@@ -27,8 +27,12 @@ The following is a list of software packages and their current versions.
 | [Gistr Plugin](https://github.com/Aetherinox/obsidian-gistr) | ![GitHub release](https://img.shields.io/github/v/release/Aetherinox/obsidian-gistr?label=&color=ba0f56) |
 | [OpenGist Software](https://github.com/thomiceli/opengist) | ![GitHub release](https://img.shields.io/github/v/release/thomiceli/opengist?label=&color=ba0f56) |
 
+<br /><br />
+
+<div align="center">
+
+**[`^        back to top        ^`](https://github.com/Aetherinox/obsidian-gistr/wiki)**
+
 </div>
 
----
-
-<br />
+<br /><br />
