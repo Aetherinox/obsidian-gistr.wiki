@@ -83,3 +83,13 @@ To download **Gistr** using BRAT:
 <br />
 
 <p align="center"><img style="width: 65%;text-align: center;border: 1px solid #353535;" src="https://github.com/Aetherinox/obsidian-gistr/assets/118329232/2650ef3f-27ca-44c8-9a7e-d5f041ef643c"></p>
+
+<br /><br />
+
+<div align="center">
+
+**[`^        back to top        ^`](#install)**
+
+</div>
+
+<br /><br />
