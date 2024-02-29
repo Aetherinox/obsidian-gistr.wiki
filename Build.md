@@ -14,8 +14,8 @@
 
 # Summary <!-- omit from toc -->
 
-- [About](#about)
-- [Status](#status)
+- [Build](#build)
+- [Contributing](#contributing)
 
 <br />
 
@@ -182,7 +182,16 @@ In your list of plugins, scroll down until you see **Gistr**, disable the plugin
 
 <br />
 
-You now have a modified plugin. If you think you've added something cool that others would enjoy, consider submitting a [Pull Request](https://github.com/Aetherinox/obsidian-gistr/pulls).
+You now have a modified plugin. 
+
+<br />
+
+---
+
+<br />
+
+# Contributing
+If you think you've added something cool that others would enjoy, consider submitting a [Pull Request](https://github.com/Aetherinox/obsidian-gistr/pulls).
 
 <br />
 
