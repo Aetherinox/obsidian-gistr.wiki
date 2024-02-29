@@ -28,7 +28,7 @@ The following instructions explain how to build your own copy of Obsidian Gistr.
 
 <br />
 
-Before brginning, you must install the following on your system:
+Before beginning, you must install the following on your system:
 - [NodeJS](https://nodejs.org/en/download/)
 - [npm](https://phoenixnap.com/kb/install-node-js-npm-on-windows)
 
@@ -149,7 +149,7 @@ npm run build
 
 <br />
  
-The above command will spit out one final `main.js` , depending on which folder you assigned above, it could either be in one of the two locations:
+The above command will spit out one final `main.js` , depending on which folder you assigned above, it could either be in one of two locations:
 
 ```
 x:\Path\To\Vault\.obsidian\plugins\gistr\dist\main.js
@@ -188,11 +188,12 @@ You now have a modified plugin. If you think you've added something cool that ot
 
 Before submitting your code, ensure you read our [Contributing Guide](https://github.com/Aetherinox/obsidian-gistr/blob/main/CONTRIBUTING.md).
 
-<br />
+<br /><br />
 
----
+<div align="center">
 
-<br />
+**[`^        back to top        ^`](#summary-)**
 
-## Download
-From the Gistr repo, download a copy of the files located in the `src folder. 
+</div>
+
+<br /><br />
