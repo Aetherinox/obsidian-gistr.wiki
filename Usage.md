@@ -18,10 +18,10 @@
   - [Github](#github)
   - [OpenGist](#opengist)
 - [Settings](#settings)
-    - [General Settings Tab](#general-settings-tab)
-    - [OpenGist Settings Tab](#opengist-settings-tab)
-    - [Github Settings Tab](#github-settings-tab)
-    - [Support Tab](#support-tab)
+    - [Global](#global)
+    - [OpenGist](#opengist-1)
+    - [Github](#github-1)
+    - [Support](#support)
 
 <br />
 
@@ -163,7 +163,7 @@ The settings for this plugin can be accessed like other plugins.
 
 <br />
 
-<p align="center"><img style="width: 65%;text-align: center;border: 1px solid #353535;" src="https://github.com/Aetherinox/obsidian-gistr/assets/118329232/ef0cb156-3621-4996-ad80-bea33e8759ef"></p>
+<p align="center"><img style="width: 65%;text-align: center;border: 1px solid #353535;" src="https://github.com/Aetherinox/obsidian-gistr/assets/118329232/fa8df828-b18c-47fe-a45f-1b944872e3d6"></p>
 
 <br />
 
@@ -180,7 +180,7 @@ Each service is broken up into categories. Click the dropdown category you wish 
 
 <br />
 
-### General Settings Tab
+### Global
 These are generic settings that do not belong to a specific category.
 
 <br />
@@ -191,7 +191,7 @@ These are generic settings that do not belong to a specific category.
 
 <br /><br />
 
-### OpenGist Settings Tab
+### OpenGist
 Opengist specific settings
 
 <br />
@@ -200,6 +200,8 @@ Opengist specific settings
 | --- | --- |
 | `Codeblock Background (Light)` | This will override OpenGist's default codeblock background color when using the **Light Theme**|
 | `Codeblock Background (Dark)` | This will override OpenGist's default codeblock background color when using the **Dark Theme**|
+| `Scrollbar track color (Light)` | Override OpenGist's default scrollbar for the light theme |
+| `Scrollbar track color (Dark)` | Override OpenGist's default scrollbar for the dark theme |
 | `Padding: Top` | The padding to add between the top of the codeblock which displays note settings, and the gist text itself.|
 | `Padding: Bottom` | The padding to add between the text of a gist and the scrollbar that appears at the bottom.|
 | `Color Theme` | Theme to use with OpenGist codeblocks |
@@ -207,7 +209,7 @@ Opengist specific settings
 
 <br /><br />
 
-### Github Settings Tab
+### Github
 Github Gist specific settings
 
 <br />
@@ -218,7 +220,7 @@ Github Gist specific settings
 
 <br /><br />
 
-### Support Tab
+### Support
 Useful buttons and links associated to the plugin, including quick-links to OpenGist and Github resources.
 
 <br />
@@ -227,6 +229,7 @@ Useful buttons and links associated to the plugin, including quick-links to Open
 | --- | --- |
 | `Getting Started` | Displays a helpful dialog with how to use Gistr |
 | `Plugin Repo` | Brings you to the Gistr repo in your browser |
+| `Plugin Vault` | Brings you to a demo vault that you can download and try. The vault shows how to use this plugin in various different ways|
 | `OpenGist: Download` | Github Repo for downloading the files to start an OpenGist server |
 | `OpenGist: Docs` | Documentation for installing and configuring OpenGist |
 | `OpenGist: Demo` | View the OpenGist demo site |
