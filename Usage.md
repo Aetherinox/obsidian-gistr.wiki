@@ -150,6 +150,21 @@ OpenGist also supports switching over to a **Dark Theme**:
 
 <br />
 
+OpenGist supports the ability to set a specific theme for a particular gist snippet, and will override whatever theme you have currently specified. You may set the theme of a specific Opengist snippet by appending `#themename` to the end of your URL.
+
+<br />
+
+```
+https://gist.yourdomain.com/Username/Gist_ID#light
+https://gist.yourdomain.com/Username/Gist_ID#dark
+```
+
+<br />
+
+<p align="center"><img style="width: 65%;text-align: center;border: 1px solid #353535;" src="https://github.com/Aetherinox/obsidian-gistr/assets/118329232/89283b6f-474c-40c5-b008-2966f506e9e1"></p>
+
+<br />
+
 ---
 
 <br />
