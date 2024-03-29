@@ -1,4 +1,5 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Aetherinox/obsidian-gistr/main/Docs/images/banner.png" width="860"></p>
+<p align="center"><img src="https://github.com/Aetherinox/obsidian-gistr/assets/118329232/106bcb32-6c6f-423c-a8c6-c6aee3d31c65" width="860"></p>
+<h1 align="center"><b>Obsidian: Gistr</b></h1>
 
 <div align="center">
 
@@ -12,45 +13,15 @@
 
 <br />
 
-# Summary <!-- omit from toc -->
-
-- [About](#about)
-- [Status](#status)
-
-<br />
-
----
-
-<br />
-
-# About
-Gistr is an [Obsidian.md](https://obsidian.md) plugin which allows the user to embed gist snippets within your notes. Currently, the following services are supported:
-- [Github Gists]([gists](https://gist.github.com))
-- [OpenGist](https://github.com/thomiceli/opengist)
-
-<br />
-
----
-
-<br />
-
-# Status
-The following is a list of software packages and their current versions.
-
-<br />
-
-| Software | Version |
-| --- | --- |
-| [Obsidian.md](https://obsidian.md/) | ![GitHub release](https://img.shields.io/github/v/release/obsidianmd/obsidian-releases?label=&color=ba0f56) |
-| [Gistr Plugin](https://github.com/Aetherinox/obsidian-gistr) | ![GitHub release](https://img.shields.io/github/v/release/Aetherinox/obsidian-gistr?label=&color=ba0f56) |
-| [OpenGist Software](https://github.com/thomiceli/opengist) | ![GitHub release](https://img.shields.io/github/v/release/thomiceli/opengist?label=&color=ba0f56) |
-
-<br /><br />
-
 <div align="center">
 
-**[`^        back to top        ^`](#summary-)**
+View the official documentation by clicking the button below. It is updated every 12 hours.
+
+<br />
+
+[![View](https://img.shields.io/badge/Official%20Documentation-%23ce1549?style=for-the-badge&logo=gitbook&link=https%3A%2F%2Faetherinox.github.io%2Fobsidian-gistr%2F)](https://aetherinox.github.io/obsidian-gistr/)
 
 </div>
+
 
 <br /><br />
